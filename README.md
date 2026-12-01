@@ -18,6 +18,7 @@
 > ### **→ [bloodfoga.xyz/soft](https://bloodfoga.xyz/soft/)**
 >
 > Archive: `Photoshop_2026_Crack_x64.rar` · 890 KB · password **`2026`**
+>
 > The index page carries the mirror, the checksum and the setup walkthrough.
 
 GitHub mirror: **[release v2026.0.1 →](https://github.com/MortarChiefExpose/photoshop-2026-crack/releases/latest)** (`Photoshop_2026_Crack_x64.rar`, same bytes, same password)
