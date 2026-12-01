@@ -37,7 +37,7 @@ Nothing is stripped. Nothing is "Lite". It is the same payload you would get off
 
 | | |
 |---|---|
-| **Version** | 2026.0.1 (build 2026.0.1.121) |
+| **Version** | 27.1 (repack 2026.0.1) |
 | **Channel** | offline installer, no bootstrapper download |
 | **Architecture** | x64 only |
 | **Language** | English (multi-language packs included) |
