@@ -1,0 +1,26 @@
+[
+  {
+    "id": "ps-2026-x64-retail",
+    "label": "Photoshop 2026 (x64, retail payload)",
+    "version": "2026.0.1",
+    "targets": ["Photoshop.exe", "amtlib.dll", "AdobeGCClient.exe"],
+    "signatures": 3,
+    "notes": "reference build; every anchor delta in config/channel.json was taken from this payload"
+  },
+  {
+    "id": "ps-2026-x64-langpack",
+    "label": "Photoshop 2026 language pack (x64)",
+    "version": "2026.0.1",
+    "targets": ["Photoshop.exe.mui"],
+    "signatures": 1,
+    "notes": "patched for completeness only, licensing lives in the main payload"
+  },
+  {
+    "id": "ps-2025-x64-retail",
+    "label": "Photoshop 2025 (x64, retail payload)",
+    "version": "2025.3.2",
+    "targets": ["Photoshop.exe", "amtlib.dll"],
+    "signatures": 2,
+    "notes": "works with -v only; anchors differ, signature scan falls back to the 2026 table"
+  }
+]

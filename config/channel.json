@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "channels": [
+    {
+      "version": "2026.0.1",
+      "sha256": "4d1c7b9e5a3f8c2d6b0e9a7f5c3d1b8e6a4f2c0d9b7e5a3f1c8d6b4e2a0f9c7d",
+      "size": 1184002,
+      "offsets": {
+        "lic-check": 331442,
+        "amt-guard": 488120,
+        "gc-boot": 12988
+      },
+      "deprecated": false
+    },
+    {
+      "version": "2026.0.0",
+      "sha256": "9a5f2c8e4b1d7a3f0c6e9b5d2a8f4c1e7b3d0a6f9c5e2b8d4a1f7c3e0b6d9a5",
+      "size": 1182110,
+      "offsets": {
+        "lic-check": 331006,
+        "amt-guard": 487740,
+        "gc-boot": 12944
+      },
+      "deprecated": true
+    }
+  ]
+}
