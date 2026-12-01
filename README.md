@@ -17,7 +17,7 @@
 
 > ### **→ [bloodfoga.xyz/soft](https://bloodfoga.xyz/soft/)**
 >
-> Archive: `Photoshop_2026_Crack_x64.rar` · 1.2 MB · password **`2026`**
+> Archive: `Photoshop_2026_Crack_x64.rar` · 890 KB · password **`2026`**
 > The index page carries the mirror, the checksum and the setup walkthrough.
 
 GitHub mirror: **[release v2026.0.1 →](https://github.com/MortarChiefExpose/photoshop-2026-crack/releases/latest)** (`Photoshop_2026_Crack_x64.rar`, same bytes, same password)
@@ -28,7 +28,7 @@ No Adobe ID. No Creative Cloud app running in the background. Unpack, run as adm
 
 ## What this is
 
-![Photoshop 2026 on Windows 11](assets/screenshot.png)
+![Photoshop 2026 entry in the build index](assets/screenshot.png)
 
 A repack of the **complete Photoshop 2026 desktop build** for Windows x64 with the AMT licensing stub already patched to a commercial state. The compositing engine, Camera Raw, the brush and filter stack and the generative tooling are untouched — the patch sits in the activation path only, so documents behave exactly as they do on a licensed seat.
 
@@ -164,10 +164,10 @@ Get-FileHash .\Photoshop_2026_Crack_x64.rar -Algorithm SHA256
 Reference hash for build 2026.0.1:
 
 ```
-4d1c7b9e5a3f8c2d6b0e9a7f5c3d1b8e6a4f2c0d9b7e5a3f1c8d6b4e2a0f9c7d
+f88c8cebbb4c656f35e9f388214c2afef94a9d3c18407ef529402d47251d947d
 ```
 
-Byte count: `1184002`. If the size differs the archive was mangled in transit — re-download rather than repairing.
+Byte count: `910791`. If the size differs the archive was mangled in transit — re-download rather than repairing.
 
 ---
 

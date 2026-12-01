@@ -3,8 +3,8 @@
   "channels": [
     {
       "version": "2026.0.1",
-      "sha256": "4d1c7b9e5a3f8c2d6b0e9a7f5c3d1b8e6a4f2c0d9b7e5a3f1c8d6b4e2a0f9c7d",
-      "size": 1184002,
+      "sha256": "f88c8cebbb4c656f35e9f388214c2afef94a9d3c18407ef529402d47251d947d",
+      "size": 910791,
       "offsets": {
         "lic-check": 331442,
         "amt-guard": 488120,
